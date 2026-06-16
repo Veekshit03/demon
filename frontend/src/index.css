@@ -1,115 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-body {
-    margin: 0;
-    font-family:
-        -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-        sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
+@layer base {
+  :root {
+    --background: 40 22% 97%;        /* #F9F8F6 */
+    --foreground: 156 36% 16%;       /* #1A362B */
+    --card: 0 0% 100%;
+    --card-foreground: 156 36% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 156 36% 16%;
+    --primary: 156 36% 16%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 115 9% 90%;         /* #E3E8E4 */
+    --secondary-foreground: 156 36% 16%;
+    --accent: 9 63% 60%;             /* #D96C5B */
+    --accent-foreground: 0 0% 100%;
+    --muted: 45 14% 91%;             /* #EBEAE6 */
+    --muted-foreground: 150 7% 39%;  /* #5C6A64 */
+    --destructive: 9 63% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 42 13% 87%;            /* #E2E0DA */
+    --input: 42 13% 87%;
+    --ring: 156 36% 16%;
+    --radius: 0.625rem;
 
-code {
-    font-family:
-        source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+    --chart-1: 156 36% 16%;
+    --chart-2: 9 63% 60%;
+    --chart-3: 45 30% 60%;
+    --chart-4: 115 20% 50%;
+    --chart-5: 200 30% 40%;
+  }
+  .dark {
+    --background: 150 33% 6%;        /* #0A130F */
+    --foreground: 40 22% 97%;
+    --card: 156 33% 10%;             /* #12231B */
+    --card-foreground: 40 22% 97%;
+    --popover: 156 33% 10%;
+    --popover-foreground: 40 22% 97%;
+    --primary: 115 9% 90%;
+    --primary-foreground: 150 33% 6%;
+    --secondary: 156 36% 16%;
+    --secondary-foreground: 40 22% 97%;
+    --accent: 9 63% 60%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 156 36% 16%;
+    --muted-foreground: 150 8% 58%;
+    --destructive: 9 75% 69%;        /* #EF8371 */
+    --destructive-foreground: 150 33% 6%;
+    --border: 156 36% 16%;
+    --input: 156 36% 16%;
+    --ring: 115 9% 90%;
+  }
 }
 
 @layer base {
-    :root {
-        --background: 0 0% 100%;
-        --foreground: 0 0% 3.9%;
-        --card: 0 0% 100%;
-        --card-foreground: 0 0% 3.9%;
-        --popover: 0 0% 100%;
-        --popover-foreground: 0 0% 3.9%;
-        --primary: 0 0% 9%;
-        --primary-foreground: 0 0% 98%;
-        --secondary: 0 0% 96.1%;
-        --secondary-foreground: 0 0% 9%;
-        --muted: 0 0% 96.1%;
-        --muted-foreground: 0 0% 45.1%;
-        --accent: 0 0% 96.1%;
-        --accent-foreground: 0 0% 9%;
-        --destructive: 0 84.2% 60.2%;
-        --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 89.8%;
-        --input: 0 0% 89.8%;
-        --ring: 0 0% 3.9%;
-        --chart-1: 12 76% 61%;
-        --chart-2: 173 58% 39%;
-        --chart-3: 197 37% 24%;
-        --chart-4: 43 74% 66%;
-        --chart-5: 27 87% 67%;
-        --radius: 0.5rem;
-    }
-    .dark {
-        --background: 0 0% 3.9%;
-        --foreground: 0 0% 98%;
-        --card: 0 0% 3.9%;
-        --card-foreground: 0 0% 98%;
-        --popover: 0 0% 3.9%;
-        --popover-foreground: 0 0% 98%;
-        --primary: 0 0% 98%;
-        --primary-foreground: 0 0% 9%;
-        --secondary: 0 0% 14.9%;
-        --secondary-foreground: 0 0% 98%;
-        --muted: 0 0% 14.9%;
-        --muted-foreground: 0 0% 63.9%;
-        --accent: 0 0% 14.9%;
-        --accent-foreground: 0 0% 98%;
-        --destructive: 0 62.8% 30.6%;
-        --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 14.9%;
-        --input: 0 0% 14.9%;
-        --ring: 0 0% 83.1%;
-        --chart-1: 220 70% 50%;
-        --chart-2: 160 60% 45%;
-        --chart-3: 30 80% 55%;
-        --chart-4: 280 65% 60%;
-        --chart-5: 340 75% 55%;
-    }
+  * { @apply border-border; }
+  html, body { @apply bg-background text-foreground; font-family: 'DM Sans', system-ui, sans-serif; }
+  h1, h2, h3, h4, h5 { font-family: 'Cabinet Grotesk', 'DM Sans', sans-serif; letter-spacing: -0.02em; }
+  ::selection { background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); }
 }
 
-@layer base {
-    * {
-        @apply border-border;
-    }
-    body {
-        @apply bg-background text-foreground;
-    }
+@layer utilities {
+  .font-display { font-family: 'Cabinet Grotesk', sans-serif; }
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+  .grain {
+    background-image: radial-gradient(rgba(0,0,0,0.04) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+  .text-overline { @apply text-xs font-bold tracking-[0.2em] uppercase text-muted-foreground; }
 }
 
-@layer base {
-    [data-debug-wrapper="true"] {
-        display: contents !important;
-    }
+/* Leaflet fixes */
+.leaflet-container { background: hsl(var(--muted)); border-radius: 0.5rem; }
+.leaflet-control-attribution { font-size: 9px !important; opacity: 0.7; }
 
-    [data-debug-wrapper="true"] > * {
-        margin-left: inherit;
-        margin-right: inherit;
-        margin-top: inherit;
-        margin-bottom: inherit;
-        padding-left: inherit;
-        padding-right: inherit;
-        padding-top: inherit;
-        padding-bottom: inherit;
-        column-gap: inherit;
-        row-gap: inherit;
-        gap: inherit;
-        border-left-width: inherit;
-        border-right-width: inherit;
-        border-top-width: inherit;
-        border-bottom-width: inherit;
-        border-left-style: inherit;
-        border-right-style: inherit;
-        border-top-style: inherit;
-        border-bottom-style: inherit;
-        border-left-color: inherit;
-        border-right-color: inherit;
-        border-top-color: inherit;
-        border-bottom-color: inherit;
-    }
+@layer base {
+  [data-debug-wrapper="true"] { display: contents !important; }
 }
