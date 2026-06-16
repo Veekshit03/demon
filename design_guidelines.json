@@ -1,0 +1,154 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_and_earthy",
+  "rationale": "Healthcare and veterinary platforms require a tone of trust, warmth, and calmness. Using 'Organic & Earthy' tones (warm sand, stone grey, forest green, terracotta) instead of clinical SaaS blues or stark whites reduces patient/pet-owner anxiety. The dark mode uses deep forest greens instead of pure blacks to maintain the organic, grounded feel.",
+  "colors": {
+    "light": {
+      "background": "#F9F8F6",
+      "foreground": "#1A362B",
+      "card": "#FFFFFF",
+      "card_foreground": "#1A362B",
+      "primary": "#1A362B",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#E3E8E4",
+      "secondary_foreground": "#1A362B",
+      "accent": "#D96C5B",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#EBEAE6",
+      "muted_foreground": "#5C6A64",
+      "border": "#E2E0DA",
+      "destructive": "#D96C5B",
+      "destructive_foreground": "#FFFFFF"
+    },
+    "dark": {
+      "background": "#0A130F",
+      "foreground": "#F9F8F6",
+      "card": "#12231B",
+      "card_foreground": "#F9F8F6",
+      "primary": "#E3E8E4",
+      "primary_foreground": "#0A130F",
+      "secondary": "#1A362B",
+      "secondary_foreground": "#F9F8F6",
+      "accent": "#D96C5B",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#1A362B",
+      "muted_foreground": "#8F9D96",
+      "border": "#1A362B",
+      "destructive": "#EF8371",
+      "destructive_foreground": "#0A130F"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "heading": "'Cabinet Grotesk', sans-serif",
+      "body": "'DM Sans', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none font-medium",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-tight font-medium",
+      "h3": "text-xl sm:text-2xl tracking-tight leading-snug font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground",
+      "overline": "text-xs font-bold tracking-[0.2em] uppercase text-muted-foreground"
+    },
+    "anti_patterns": [
+      "Do not use Inter, Roboto, or generic sans-serifs for headings.",
+      "Do not center-align blocks of text; rely on strong left alignment for readability.",
+      "Avoid bolding everything. Use font-medium for structure."
+    ]
+  },
+  "layout_and_spacing": {
+    "spacing_scale": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-24 md:py-32",
+      "component_gap": "gap-8 md:gap-12"
+    },
+    "grids": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+      "marketing": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 md:gap-12"
+    },
+    "rules": [
+      "Mobile-first responsive grids always start at grid-cols-1.",
+      "Never fill 100% of the grid perfectly on marketing pages. Use asymmetry.",
+      "Dashboards must utilize every pixel. Use h-full on children to match heights."
+    ]
+  },
+  "surfaces": {
+    "marketing_cards": "bg-card border border-border shadow-sm rounded-xl",
+    "dashboard_cards": "bg-card border border-border rounded-lg shadow-none",
+    "glassmorphism": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20 shadow-sm",
+    "rules": [
+      "Do not use Glassmorphism for clinical/medical data (dashboards). Medical data needs solid backgrounds to prevent visual refraction and maintain accessibility.",
+      "Use Glassmorphism strictly for sticky headers or floating navs.",
+      "Buttons should have crisp edges (rounded-md or rounded-lg) rather than pill shapes, providing an architectural and reliable feel."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 transition-colors rounded-lg px-6 py-3",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90 transition-colors rounded-lg",
+      "ghost": "hover:bg-accent hover:text-accent-foreground transition-colors"
+    },
+    "inputs": "bg-background border border-border rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all",
+    "emergency_alert": "bg-destructive/10 border-l-4 border-destructive text-destructive-foreground p-4 rounded-r-lg",
+    "dual_toggle": "Flex container with large touch targets. Active state uses bg-primary text-primary-foreground, inactive uses bg-muted text-muted-foreground."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instruction": "Default to Lucide React as it is installed. Use consistent stroke widths (usually 1.5 or 2). For emergency icons, use a filled variant or thicker stroke."
+  },
+  "images": {
+    "hero_human": {
+      "url": "https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjBwYXRpZW50JTIwc21pbGluZyUyMGNsaW5pY3xlbnwwfHx8fDE3ODE1NzYyNjN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Doctor consulting with patient in medical office",
+      "usage": "Hero section background or large featured image for Human Healthcare side."
+    },
+    "hero_vet": {
+      "url": "https://images.unsplash.com/photo-1644675272883-0c4d582528d8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHw0fHx2ZXRlcmluYXJpYW4lMjBkb2clMjBzbWlsaW5nfGVufDB8fHx8MTc4MTU3NjI2M3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Veterinarian with a dog",
+      "usage": "Hero section background or large featured image for Veterinary Healthcare side."
+    },
+    "hospital_exterior": {
+      "url": "https://images.unsplash.com/photo-1596541223130-5d31a73fb6c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwY2xpbmljJTIwYnVpbGRpbmclMjBleHRlcmlvcnxlbnwwfHx8fDE3ODE1NzYyNjh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Modern medical clinic building exterior",
+      "usage": "Used in the 'Nearby Healthcare Map' section or hospital listings."
+    },
+    "abstract_medical_bg": {
+      "url": "https://images.unsplash.com/photo-1743657166981-8d8e11d03c3e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1lZGljYWwlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4MTU3NjI2OHww&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract, flowing lines on a light blue background",
+      "usage": "Soft background for AI Chat Assistant or Symptom Analyzer wrapper."
+    },
+    "golden_retriever": {
+      "url": "https://images.unsplash.com/photo-1639374937078-886e07d66ca3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjByZXRyaWV2ZXIlMjBkb2clMjBvdXRkb29yc3xlbnwwfHx8fDE3ODE1NzYyNjh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Large brown dog laying on wooden floor",
+      "usage": "Pet profile placeholder or veterinary marketing feature."
+    }
+  },
+  "pages": {
+    "landing_page": {
+      "structure": "Split or toggle hero defining 'Human' vs 'Vet'. Use high-quality photography and soft overlays. The narrative should focus on unified care.",
+      "hero_overlay": "bg-black/30 for dark images, or subtle gradient to ensure text readability without muting the image entirely."
+    },
+    "symptom_analyzer": {
+      "structure": "Conversational UI or stepped wizard. Clear, solid cards. Do not use complex backgrounds here—focus on legibility.",
+      "severity_meter": "Use a subtle progress bar. Green (Low), Yellow (Moderate), Terracotta (High/Emergency). Do not use pure red."
+    },
+    "dashboard": {
+      "structure": "Side navigation for medical history, appointments, and pet profiles. Dense 'Control Room' grid. Flat cards with 1px border. No shadows."
+    },
+    "emergency_system": {
+      "structure": "Full-width red/terracotta banner at the top of the screen. Immediate CTAs for 'Call Ambulance' or 'Find Nearest Vet'. Bold, uppercase overline typography."
+    }
+  },
+  "animations": {
+    "hover": "Transition transform and background-color. Example: hover:-translate-y-1 hover:shadow-md transition-all duration-300 ease-out",
+    "page_load": "Fade up list items with staggered delays (framer-motion or simple CSS animation).",
+    "accessibility": "Always wrap complex animations in prefers-reduced-motion media queries."
+  },
+  "testing": {
+    "data_testid_rules": "All interactive elements (buttons, toggles, form inputs, map markers, chat inputs) MUST include a data-testid attribute in kebab-case based on role (e.g., data-testid='hero-human-toggle', data-testid='symptom-submit-button')."
+  },
+  "instructions_to_main_agent": "1. Initialize Tailwind with the provided color hexes in the 'theme' section. 2. Implement 'Cabinet Grotesk' for headings and 'DM Sans' for body text (use Google Fonts or Fontsource). 3. Build a dual-toggle hero section that switches context between Human and Veterinary care, swapping the images and text dynamically. 4. Use purely solid backgrounds with 1px borders for all dashboard data cards to maintain a clinical, readable structure. 5. Emphasize the 'Emergency Detection' banner using the 'destructive' terracotta color. 6. Use React Leaflet for the Nearby Healthcare Map. 7. Do not use generic Shadcn blue. Ensure all components map to the 'primary' Forest Green and 'accent' Terracotta. 8. Strictly implement data-testid attributes on all interactive elements as defined in the rules. 9. Create standard .js files for React components, no .tsx."
+}
